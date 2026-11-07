@@ -1,0 +1,30 @@
+{
+  "schema": "m2e_main_initial_source_v1",
+  "source_snapshot_sha256": {
+    "methods/fine_time8/base/project4/models/m2e_motion.py": "d93fd046cfa5d1313a29f0c578ea71c236eba3af53bfc27c3d5d23ebcff49220",
+    "methods/fine_time8/base/rebuttal/code/data_loaders/MotionEvUAVDatasetExplore.py": "02449c920953b81773b21c19794bb9e963d195eeb8cce064ed90059858c5d112",
+    "methods/fine_time8/recovery/scorer.py": "34cbc19c427bcac97f82afa0bc336c22ff551cd70e5ac4b6c856fff066f7b18a",
+    "methods/fine_time8/recovery/architecture.py": "72dc7bf0188c368aa0bf8c28103a7415247834885bf22fefe258a159ec7804d7",
+    "methods/fine_time8/base/project4/utils/motion_train_utils.py": "3bde0220834bdcf875a740ee363a86256ed4123f334734b356495922021c97c7",
+    "temporal_proposal_utilities": "d7dd8ae78c9fd21fe498c5fe03bb4fc6db698c87b2c6ca4073044d43cfd606f8",
+    "methods/fine_time8/recovery/build_tgr_grid8.py": "e24fe7804d9174c1b176dfa8d2af3945f8f87f5c765bd5182c86ec7c5c76de28",
+    "methods/fine_time8/recovery/train_p20e_lf_grid8_30e.py": "3c050c963f64922e3cf406b0c45867612d24e9f607883217603f71bb06955478"
+  },
+  "public_sha256": {
+    ".gitignore": "937c41e9b825749a2615f8e6f4050c6e42e0743a2dc64d33dc717165757ca5c7",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "bff2c2c5ca24e108fe43e4d7c3e63998fb3071bc35d88d1f27bf5f622557b545",
+    "m2e_point/__init__.py": "714ec20cb10c632a38b390646511fbe903a9ded524a9390aef8aafe018a448e3",
+    "m2e_point/dataset.py": "1538826b416b0d86f124c6de7640c04c07a20a2a782e39db7db8a6d435363fea",
+    "m2e_point/losses_and_metrics.py": "3bde0220834bdcf875a740ee363a86256ed4123f334734b356495922021c97c7",
+    "m2e_point/model.py": "ace795b491eeee3cfb4d409a0447fc42674385eef9197b13354192bdad406ce0",
+    "m2e_point/refiner.py": "73bdb4f0a5e7510f2da19eba65befbca456e79eeba832ceb97a446c00346bbe3",
+    "m2e_point/sampling.py": "3c494989329e286a25394b5f4d5703d0df1c0e562c2d811fb1bac2c9b85e4c7e",
+    "m2e_point/scorer.py": "2401f5cef779adb0b299b54129b8e676731e2e007a1135f3bd509d724e642a4f",
+    "m2e_point/smoke_test.py": "77bb024a61a481d3f02d222fc38ec47c424ca8bbc4a9241caf7eaccd4f6240bf",
+    "m2e_point/spatial.py": "99794bb33c205427d5f9b0b4fc96d783c8c409eb97d1edbefa94692394ce9358",
+    "m2e_point/temporal.py": "bf7cf8512d3a07b451a9dd766f69fdce76b6f9b70d3be72906b39a371cee110f",
+    "m2e_point/temporal_utils.py": "d7dd8ae78c9fd21fe498c5fe03bb4fc6db698c87b2c6ca4073044d43cfd606f8",
+    "requirements.txt": "f5da420b224c31fe695fca092e5cc22cd8f34e62665a200bc3a821bc4ca3c13f"
+  }
+}
